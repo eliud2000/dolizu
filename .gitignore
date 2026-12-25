@@ -1,0 +1,7 @@
+# Dépendances & builds
+node_modules/
+dist/
+build/
+
+# Secrets & logs
+.env
